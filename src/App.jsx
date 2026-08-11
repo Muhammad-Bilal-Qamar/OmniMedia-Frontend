@@ -26,8 +26,7 @@ import ApiKeyModal from "./components/ApiKeyModal";
 import HumanReviewPanel from "./components/HumanReviewPanel";
 import MemoryTimelineEntry from "./components/MemoryTimelineEntry";
 import { getStoredGroqKey, hasStoredGroqKey, clearStoredGroqKey } from "./lib/apiKey";
-
-const API_BASE_URL = "http://localhost:8000";
+import { API_BASE_URL } from "./lib/config";
 
 const PRESET_TOPICS = [
   "Autonomous AI Agents in Enterprise Systems 2026",
