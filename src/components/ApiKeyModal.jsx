@@ -1,8 +1,7 @@
 import React, { useState } from "react";
 import { KeyRound, AlertCircle, Loader2, ExternalLink, ShieldCheck } from "lucide-react";
 import { setStoredGroqKey } from "../lib/apiKey";
-
-const API_BASE_URL = "http://localhost:8000";
+import { API_BASE_URL } from "../lib/config";
 
 /**
  * Unskippable full-screen modal shown when there is no valid Groq API key
